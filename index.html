@@ -4,11 +4,13 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#14182B" />
-<title>혼인사주 | 2027 신년운세 · 비대면 사주 PDF</title>
-<meta name="description" content="정통 명리학 기반 비대면 사주 리포트. 990원 체험부터 2027 신년운세, 1인 심층, 2인 궁합까지. 채팅으로 신청하고 PDF로 받아보세요." />
+<title>혼인사주 | 이별징조·재회·연애 사주 · 비대면 PDF</title>
+<meta name="description" content="헤어질 징조인지, 돌아올 사람인지. 연애·재회·이별징조 사주를 채팅으로 무료 3줄부터. 990원 핵심 리포트, 이별징조·재회 심층 25~30p PDF, 2인 궁합까지." />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="2027년, 내 운은 어디로 흐를까요? | 혼인사주" />
-<meta property="og:description" content="990원 체험 리포트부터 2027 신년운세까지. 전화·방문 없이 채팅으로 신청하고 PDF로 받아보세요." />
+<meta property="og:title" content="헤어질 징조인지, 돌아올 사람인지 | 혼인사주" />
+<meta property="og:description" content="연애·재회·이별징조 사주. 상대방 정보 없이 내 사주만으로, 무료 3줄 풀이부터 재회 심층 PDF까지." />
+<meta property="og:image" content="https://cy5mqbwpw5-pixel.github.io/honinsaju/assets/love-reunion-promo.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
 <!--
   ============================================================
   SETUP CHECKLIST  (이 5곳만 바꾸면 바로 배포 가능)
@@ -83,7 +85,7 @@
     overflow:hidden;
   }
   .hero::after{
-    content:"命";
+    content:"緣";
     position:absolute;right:-18px;top:10px;
     font-size:180px;line-height:1;
     color:rgba(255,255,255,.045);
@@ -296,6 +298,22 @@
   .rp-meta{font-size:11.5px;color:#9A9486;margin-top:10px}
   .hidden{display:none !important}
 
+  /* ---------- how it works ---------- */
+  .how{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .flow{display:grid;gap:11px;margin:0 0 20px;list-style:none;padding:0}
+  .flow-item{display:flex;gap:13px;background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:15px 16px}
+  .flow-num{flex:0 0 30px;height:30px;border-radius:50%;background:var(--ink);color:var(--gold-soft);display:grid;place-items:center;font-size:13px;font-weight:800}
+  .flow-item h3{margin:0 0 3px;font-size:14.5px;letter-spacing:-.3px}
+  .flow-item p{margin:0;font-size:12.5px;color:var(--muted);letter-spacing:-.2px}
+  .flow-item .tag{display:inline-block;margin-left:6px;font-size:10.5px;font-weight:800;color:#8A6A00;background:rgba(201,162,39,.16);border-radius:5px;padding:1px 6px;vertical-align:2px}
+  .scope{display:grid;gap:9px}
+  .scope-box{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:14px 16px}
+  .scope-box.no{background:#FCF7F5;border-color:#EEDCD6}
+  .scope-box b{display:block;font-size:12.5px;letter-spacing:-.2px;margin-bottom:6px}
+  .scope-box.yes b{color:var(--ok)}
+  .scope-box.no b{color:#B2503B}
+  .scope-box p{margin:0;font-size:12.5px;color:var(--muted);letter-spacing:-.2px}
+
   /* ---------- FAQ ---------- */
   .faq{background:var(--cream)}
   details{
@@ -388,20 +406,20 @@
   <div class="hero">
     <div class="wrap">
       <div class="badges">
-        <span class="badge gold">정통 명리학 기반</span>
-        <span class="badge">비대면 PDF 리포트</span>
-        <span class="badge">채팅 상담</span>
+        <span class="badge gold">이별징조 자가진단</span>
+        <span class="badge">재회 타이밍</span>
+        <span class="badge">무료 3줄 풀이</span>
       </div>
-      <h1>2027년, 내 운은<br /><span class="accent">어디로 흐를까요?</span></h1>
+      <h1>헤어질 징조인지,<br /><span class="accent">돌아올 사람인지</span></h1>
       <p class="lead">
-        전화도, 방문도, 얼굴 노출도 없이.<br />
-        채팅으로 사주를 보내면 PDF 리포트로 받아보세요.
+        연락이 줄어든 그 마음, 지금 어디쯤인지.<br />
+        생년월일 하나로 무료 3줄부터 PDF 리포트까지 받아보세요.
       </p>
       <div class="hero-cta">
-        <a class="btn btn-primary" id="heroCta" href="#apply">990원 체험 시작</a>
+        <a class="btn btn-primary" id="heroCta" href="#apply">재회 무료 풀이 받기</a>
         <a class="btn btn-ghost" href="#products">가격 보기</a>
       </div>
-      <p class="price-note">체험 리포트 9,900원 → 990원 · 2027 신년운세 반값 진행 중</p>
+      <p class="price-note">990원 연애·재회 핵심 · 이별징조·재회 심층 59,000원 → 29,800원 · 상대방 정보 없어도 됩니다</p>
     </div>
   </div>
 
@@ -409,8 +427,8 @@
   <div class="trust">
     <div class="wrap">
       <div class="trust-grid">
-        <div class="trust-item"><b>24시간</b><span>접수</span></div>
-        <div class="trust-item"><b>25~30p</b><span>PDF 분량</span></div>
+        <div class="trust-item"><b>무료 3줄</b><span>1차 풀이</span></div>
+        <div class="trust-item"><b>25~30p</b><span>심층 PDF</span></div>
         <div class="trust-item"><b>채팅만</b><span>비대면</span></div>
         <div class="trust-item"><b>48시간</b><span>최대 발송</span></div>
       </div>
@@ -421,21 +439,68 @@
   <section class="empathy">
     <div class="wrap">
       <div class="sec-head">
-        <div class="sec-kicker">Before</div>
-        <h2>요즘 이런 생각, 하셨죠?</h2>
-        <p class="sec-sub">하나만 해당돼도 지금 흐름을 짚어볼 때예요.</p>
+        <div class="sec-kicker">Check</div>
+        <h2>이별 징조, 몇 개나 해당되세요?</h2>
+        <p class="sec-sub">3개 이상이면 지금 관계의 흐름이 바뀌는 중일 수 있어요. 진단이 아니라 신호입니다.</p>
       </div>
       <ul class="check-list">
-        <li><span class="box" aria-hidden="true"></span>올해는 뭔가 애매하게 끝난 것 같다</li>
-        <li><span class="box" aria-hidden="true"></span>내년에 이직을 해야 할지, 버텨야 할지 모르겠다</li>
-        <li><span class="box" aria-hidden="true"></span>돈은 들어오는데 왜인지 모이지가 않는다</li>
-        <li><span class="box" aria-hidden="true"></span>사람 때문에 마음이 자꾸 흔들린다</li>
-        <li><span class="box" aria-hidden="true"></span>열심히 사는데, 되는 일이 하나도 없다</li>
+        <li><span class="box" aria-hidden="true"></span>연락 간격이 하루씩 늘어난다</li>
+        <li><span class="box" aria-hidden="true"></span>만나자는 말에 핑계가 붙는다</li>
+        <li><span class="box" aria-hidden="true"></span>미래 얘기를 웃으면서 넘긴다</li>
+        <li><span class="box" aria-hidden="true"></span>다툰 뒤에 먼저 연락하지 않는다</li>
+        <li><span class="box" aria-hidden="true"></span>둘만의 약속보다 친구 약속이 먼저다</li>
+        <li><span class="box" aria-hidden="true"></span>연락은 하는데 대화가 짧아졌다</li>
       </ul>
       <p class="tail">
-        사주는 점쟁이의 예언이 아니라 <b>내 인생의 날씨 예보</b>에 가까워요.<br />
-        비 오는 날 우산을 챙기듯, 미리 알면 준비할 수 있습니다.
+        아직 이별이 아니어도, 방향이 틀어지고 있다는 신호일 수 있어요.<br />
+        <b>사주는 예언이 아니라 내 인생의 날씨 예보</b>에 가까우니까, 미리 알면 준비할 수 있습니다.
       </p>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="how" id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">How it works</div>
+        <h2>연애·재회 상담은 이렇게 진행돼요</h2>
+        <p class="sec-sub">무료 3줄로 시작해서, 필요할 때만 리포트로 넘어갑니다.</p>
+      </div>
+
+      <ol class="flow">
+        <li class="flow-item">
+          <span class="flow-num">1</span>
+          <div>
+            <h3>채팅에 생년월일만 <span class="tag">무료</span></h3>
+            <p>이별 징조와 재회 흐름을 핵심 3~4줄로 먼저 보내드려요. 상대방 생년월일은 없어도 됩니다.</p>
+          </div>
+        </li>
+        <li class="flow-item">
+          <span class="flow-num">2</span>
+          <div>
+            <h3>990원 연애·재회 핵심 리포트 <span class="tag">3p</span></h3>
+            <p>이별 징조 자가진단 결과, 재회 흐름(있는 편/보통/약한 편), 반복하는 사랑 패턴을 3장으로. 12시간 이내.</p>
+          </div>
+        </li>
+        <li class="flow-item">
+          <span class="flow-num">3</span>
+          <div>
+            <h3>이별징조·재회 심층 리포트 <span class="tag">25~30p</span></h3>
+            <p>이별의 징조가 시작된 지점, 다시 이어지는 달과 기다려야 하는 달(2027년 월별), 새 인연의 시기까지.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="scope">
+        <div class="scope-box yes">
+          <b>이런 걸 봐드려요</b>
+          <p>이별 징조 · 재회 흐름과 시기 · 새 인연이 들어오는 달 · 반복되는 연애 패턴 · 결혼·동거 시기 · 2인 궁합</p>
+        </div>
+        <div class="scope-box no">
+          <b>이런 건 안 해요</b>
+          <p>상대방 감시·통제, 상대 개인정보·연락처 요구, &ldquo;무조건 재회&rdquo; 같은 확답과 확률 숫자, 의료·법률·투자 판단</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -445,76 +510,77 @@
       <div class="sec-head">
         <div class="sec-kicker">Report</div>
         <h2>상품 &amp; 가격</h2>
-        <p class="sec-sub">처음이시면 990원 체험부터. 정가 대비 표시된 금액으로 진행됩니다.</p>
+        <p class="sec-sub">처음이시면 990원 핵심부터. 재회가 궁금하면 심층, 두 사람이면 궁합입니다.</p>
       </div>
 
       <div class="products">
 
         <article class="card">
           <div class="card-top">
-            <div class="card-title">990원 체험 리포트</div>
+            <div class="card-title">990원 연애·재회 핵심</div>
             <div class="card-tag">1인 · 3p</div>
           </div>
-          <p class="card-desc">"내 사주가 뭘 말하는지" 딱 3페이지만.</p>
+          <p class="card-desc">지금 이 관계가 어디쯤인지, 딱 3페이지.</p>
           <div class="prices">
             <span class="price-old">9,900원</span>
             <span class="price-now">990<small>원</small></span>
             <span class="price-off">90%</span>
           </div>
           <ul class="feat">
-            <li>일간 · 타고난 기질 한 줄</li>
-            <li>강점 1개 · 지금 조심할 것 1개</li>
+            <li>이별 징조 자가진단 결과</li>
+            <li>재회 흐름 (있는 편 / 보통 / 약한 편)</li>
+            <li>내가 사랑할 때 반복하는 패턴</li>
             <li>PDF 3p + 요약 카드 1장</li>
-            <li>태어난 시간 몰라도 신청 가능</li>
+            <li>상대방 정보 없어도 신청 가능</li>
           </ul>
-          <button class="btn btn-outline btn-block js-pick" data-name="990원 체험 리포트" data-price="990">이 상품으로 신청</button>
+          <button class="btn btn-outline btn-block js-pick" data-name="990원 연애·재회 핵심" data-price="990">이 상품으로 신청</button>
         </article>
 
         <article class="card">
           <div class="card-top">
-            <div class="card-title">2027 신년운세</div>
+            <div class="card-title">2027 연애·결혼운</div>
             <div class="card-tag">1인 · 12~15p</div>
           </div>
-          <p class="card-desc">2027 정미년, 12개월을 달력처럼.</p>
+          <p class="card-desc">2027 정미년, 연애와 결혼의 12개월.</p>
           <div class="prices">
             <span class="price-old">32,800원</span>
             <span class="price-now">19,800<small>원</small></span>
             <span class="price-off">40%</span>
           </div>
           <ul class="feat">
-            <li>상반기 / 하반기 큰 흐름</li>
-            <li>돈이 들어오는 달 · 조심할 달</li>
-            <li>직장·관계 변화 포인트</li>
+            <li>인연이 들어오는 달 · 조심할 달</li>
+            <li>지금 만나는 사람과 이어질 흐름</li>
+            <li>결혼·동거·소개팅 시기</li>
             <li>PDF 12~15p + 요약 카드 2장</li>
           </ul>
-          <button class="btn btn-outline btn-block js-pick" data-name="2027 신년운세" data-price="19,800">이 상품으로 신청</button>
+          <button class="btn btn-outline btn-block js-pick" data-name="2027 연애·결혼운" data-price="19,800">이 상품으로 신청</button>
         </article>
 
         <article class="card featured">
-          <span class="ribbon">가장 많이 선택</span>
+          <span class="ribbon">재회 상담 1순위</span>
           <div class="card-top">
-            <div class="card-title">1인 심층 리포트</div>
+            <div class="card-title">이별징조·재회 심층</div>
             <div class="card-tag">1인 · 25~30p</div>
           </div>
-          <p class="card-desc">원국부터 대운·세운·월별까지 한 번에.</p>
+          <p class="card-desc">이별의 징조부터 다시 이어지는 달까지.</p>
           <div class="prices">
             <span class="price-old">59,000원</span>
             <span class="price-now">29,800<small>원</small></span>
             <span class="price-off">49%</span>
           </div>
           <ul class="feat">
-            <li>타고난 기질과 반복되는 패턴</li>
-            <li>10년 대운의 현재 위치</li>
-            <li>2027 월별 흐름 (돈 / 일 / 사람)</li>
-            <li>조심할 선택 3 · 유리한 시기 3</li>
-            <li>PDF 25~30p + 요약 카드 3장</li>
+            <li>이별 징조가 시작된 지점 (원국·세운)</li>
+            <li>재회 흐름과 그렇게 보는 근거</li>
+            <li>다시 이어지는 달 · 기다릴 달 (2027 월별)</li>
+            <li>새 인연 시기 · 반복하는 실수 3</li>
+            <li>PDF 25~30p + 요약 카드 2장</li>
           </ul>
-          <button class="btn btn-primary btn-block js-pick" data-name="1인 심층 리포트" data-price="29,800">이 상품으로 신청</button>
+          <button class="btn btn-primary btn-block js-pick" data-name="이별징조·재회 심층 리포트" data-price="29,800">이 상품으로 신청</button>
         </article>
 
         <article class="card">
           <div class="card-top">
-            <div class="card-title">2인 프리미엄 + 궁합</div>
+            <div class="card-title">2인 궁합·재회 프리미엄</div>
             <div class="card-tag">2인 · 50p</div>
           </div>
           <p class="card-desc">두 사람을 한 권에. 궁합 10p 무료 포함.</p>
@@ -524,12 +590,13 @@
             <span class="price-off">45%</span>
           </div>
           <ul class="feat">
-            <li>각자 20p + 궁합 10p</li>
+            <li>각자 20p + 궁합(재회) 10p</li>
             <li>부딪히는 지점 / 오래 가는 지점</li>
-            <li>연인·부부·가족·동업자 모두 가능</li>
+            <li>재회 후 반복될 문제와 피하는 법</li>
+            <li>연인·전 연인·부부·썸 모두 가능</li>
             <li>궁합 리포트(22,800원) 무료 포함</li>
           </ul>
-          <button class="btn btn-outline btn-block js-pick" data-name="2인 프리미엄 + 궁합" data-price="49,000">이 상품으로 신청</button>
+          <button class="btn btn-outline btn-block js-pick" data-name="2인 궁합·재회 프리미엄" data-price="49,000">이 상품으로 신청</button>
         </article>
 
       </div>
@@ -548,7 +615,7 @@
       <div class="order-box">
         <div>
           <div class="ok-k">선택한 상품</div>
-          <strong id="orderName">990원 체험 리포트</strong>
+          <strong id="orderName">990원 연애·재회 핵심</strong>
         </div>
         <div style="text-align:right">
           <div class="ok-k">결제 금액</div>
@@ -558,7 +625,7 @@
 
       <ol class="steps">
         <li><b>상품을 고릅니다.</b> 위 카드에서 "이 상품으로 신청"을 누르면 여기에 표시돼요.</li>
-        <li><b>당근 채팅으로 신청</b> — 상품명과 함께 생년월일(양/음력) · 태어난 시간(모르면 "모름") · 성별을 보내주세요.</li>
+        <li><b>당근 채팅으로 신청</b> — 상품명과 함께 생년월일(양/음력) · 태어난 시간(모르면 "모름") · 궁금한 것 한 줄을 보내주세요. <b>상대방 생년월일은 없어도 됩니다.</b></li>
         <li><b>아래 계좌로 입금</b>합니다. 계좌번호는 버튼으로 복사할 수 있어요.</li>
         <li><b>입금자명이 다르면</b> 채팅에 이름만 알려주세요. 확인 후 바로 작성 시작합니다.</li>
         <li><b>24~48시간 이내</b> 요약 카드 이미지 + PDF 링크로 보내드립니다.</li>
@@ -602,15 +669,16 @@
             <div class="screen-bar">요약 카드 미리보기</div>
             <div class="summary-card">
               <div class="sc-head">
-                <div class="t">2027 신년운세 · SUMMARY</div>
+                <div class="t">재회·연애 · SUMMARY</div>
                 <div class="n">김○○ 님</div>
               </div>
               <div class="sc-row"><span>일간</span><b>계수(癸水)</b></div>
-              <div class="sc-row"><span>강점</span><b>눈치 · 공감</b></div>
-              <div class="sc-row"><span>2027 흐름</span><b>정리와 결실</b></div>
-              <div class="sc-row"><span>유리한 달</span><b>3월 · 9월</b></div>
-              <div class="sc-row"><span>조심할 달</span><b>6월 · 11월</b></div>
-              <div class="sc-foot">명리학 이론 기반 참고용 콘텐츠</div>
+              <div class="sc-row"><span>사랑 패턴</span><b>눈치 · 맞춤</b></div>
+              <div class="sc-row"><span>이별 징조</span><b>3개 / 6</b></div>
+              <div class="sc-row"><span>재회 흐름</span><b>보통</b></div>
+              <div class="sc-row"><span>이어지는 달</span><b>12월 말 · 3월</b></div>
+              <div class="sc-row"><span>피할 것</span><b>새벽 연락</b></div>
+              <div class="sc-foot">명리학 이론 기반 참고용 · 확답 아님</div>
             </div>
           </div>
         </div>
@@ -648,9 +716,33 @@
       </div>
 
       <details open>
+        <summary>재회될 수 있나요? 확률로 알려주세요.</summary>
+        <div class="ans">
+          <p>확률을 숫자로 말씀드리지는 않습니다. 그건 아무도 맞힐 수 없고, 숫자를 보면 오히려 판단을 그르치기 쉬워요.</p>
+          <p>대신 <b>있는 편 / 보통 / 약한 편</b>으로 흐름을 말씀드리고, 다시 이어지기 좋은 달과 기다려야 하는 달을 짚어드립니다. "무조건 돌아온다"는 말은 하지 않습니다.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>상대방 생년월일 없이도 볼 수 있나요?</summary>
+        <div class="ans">
+          <p>됩니다. 내 사주만으로도 인연의 특징, 헤어진 시기, 다시 이어지는 달은 충분히 나옵니다.</p>
+          <p>상대 생년월일이 있으면 두 사람 사이에서 반복되는 문제까지 더 볼 수 있어서, 있으면 좋은 정도예요. 상대방 주민번호나 연락처는 필요 없습니다.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>이별징조 자가진단은 어떻게 보는 건가요?</summary>
+        <div class="ans">
+          <p>연락·만남·대화·다툼 뒤 행동 같은 신호를 항목으로 정리해, 몇 개가 겹치는지로 지금 관계의 방향을 봅니다.</p>
+          <p>3개 이상이면 정리 쪽으로 기우는 흐름, 1~2개면 일시적인 소강상태로 보는 편이에요. 다만 이건 진단이 아니라 신호라서, 사주 원국과 함께 봐야 정확합니다.</p>
+        </div>
+      </details>
+
+      <details>
         <summary>태어난 시간을 모르는데 괜찮나요?</summary>
         <div class="ans">
-          <p>괜찮습니다. "모름"으로 두고 시주(시간)를 제외해 봐드려요. 성향·재물·직장 흐름은 충분히 나옵니다.</p>
+          <p>괜찮습니다. "모름"으로 두고 시주(시간)를 제외해 봐드려요. 연애 패턴과 재회 흐름은 충분히 나옵니다.</p>
           <p>나중에라도 시간을 알게 되면 알려주세요. 그때 보완해서 다시 짚어드릴게요.</p>
         </div>
       </details>
@@ -666,16 +758,16 @@
       <details>
         <summary>얼마나 걸리나요? / 환불 되나요?</summary>
         <div class="ans">
-          <p>체험 12시간, 신년운세 24시간, 심층 24~48시간입니다. 급하시면 순서를 조정해 먼저 만들어드릴 수 있어요.</p>
+          <p>핵심 12시간, 2027 연애·결혼운 24시간, 이별징조·재회 심층 24~48시간입니다. 급하시면 순서를 조정해 먼저 만들어드릴 수 있어요.</p>
           <p>작성 전에는 전액 환불됩니다. 작성이 시작된 뒤에는 수정 1회로 도와드립니다.</p>
         </div>
       </details>
 
       <details>
-        <summary>2인 궁합도 볼 수 있나요?</summary>
+        <summary>2인 궁합·재회도 볼 수 있나요?</summary>
         <div class="ans">
-          <p>됩니다. 두 분 생년월일(양/음력)·시간·성별을 각각 보내주세요. 연인·부부·가족·동업자 모두 가능합니다.</p>
-          <p>상대를 통제하려는 목적의 상담은 정중히 사양하고 있어요.</p>
+          <p>됩니다. 두 분 생년월일(양/음력)·시간을 각각 보내주세요. 연인·전 연인·부부·썸 모두 가능합니다.</p>
+          <p>재회한 뒤에 다시 반복될 문제까지 같이 짚어드리고, 상대를 통제하려는 목적의 상담은 정중히 사양하고 있어요.</p>
         </div>
       </details>
 
@@ -684,14 +776,6 @@
         <div class="ans">
           <p>당근 채팅은 PDF 파일 전송이 지원되지 않습니다. 그래서 고화질 JPG 요약 카드와 비공개 PDF 링크를 함께 보내드려요.</p>
           <p>링크는 7일간 유효하고, 만료되면 채팅 한 마디로 다시 발급해드립니다.</p>
-        </div>
-      </details>
-
-      <details>
-        <summary>사주를 처음 보는데, 뭘 물어봐야 할지 모르겠어요.</summary>
-        <div class="ans">
-          <p>"1995년 7월 5일 양력, 시간 모름, 여, 요즘 사는 게 답답해요" — 이 정도면 충분합니다.</p>
-          <p>궁금한 게 딱히 없어도 괜찮아요. 그게 오히려 정확할 때도 많습니다.</p>
         </div>
       </details>
     </div>
@@ -706,10 +790,15 @@
     <div class="f-sep"></div>
     <p class="disc">
       <strong>고지</strong> — 본 리포트는 명리학 이론을 바탕으로 작성한 참고용 콘텐츠이며, 미래를 단정하지 않습니다.
-      의료·법률·투자 등 전문가 판단을 대체하지 않습니다. 일부 과정에 AI 도구를 활용합니다.
+      재회·연애의 결과를 보장하지 않고, 확률 수치도 제시하지 않습니다. 의료·법률·투자 등 전문가 판단을 대체하지 않으며, 일부 과정에 AI 도구를 활용합니다.
+    </p>
+    <p class="disc">
+      <strong>상담 범위</strong> — 상대방을 감시·통제하거나 상대방의 개인정보를 알아보는 상담은 받지 않습니다.
+      이별징조 자가진단은 진단이 아닌 참고용 신호입니다.
     </p>
     <p class="disc">
       <strong>개인정보</strong> — 생년월일·시간은 리포트 작성 목적 외 사용하지 않으며, 발송 후 30일 이내 파기합니다.
+      상대방의 주민번호·연락처는 수집하지 않습니다.
     </p>
     <p class="disc">
       <strong>환불</strong> — 작성 시작 전 전액 환불, 작성 후 수정 1회. 19세 미만은 보호자 동의 후 신청 가능합니다.
@@ -720,7 +809,7 @@
 <!-- FIXED CTA -->
 <div class="sticky-cta">
   <div class="sticky-inner">
-    <a class="btn btn-primary" id="chatBtn" href="#apply">당근 채팅으로 신청</a>
+    <a class="btn btn-primary" id="chatBtn" href="#apply">재회 무료 풀이 받기</a>
     <a class="btn btn-secondary" href="#products">가격</a>
   </div>
 </div>
